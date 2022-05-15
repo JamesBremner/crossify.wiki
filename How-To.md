@@ -24,6 +24,8 @@ How to:
 * Click on the clues button
 * Click on menu item File | Words
 
+![image](https://user-images.githubusercontent.com/2046227/168495468-c81b0f18-5c36-4616-84de-c793d75b0007.png)
+
 # Save the work
 
 * Click on the menu item File | Save
