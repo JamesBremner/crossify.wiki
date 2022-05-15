@@ -7,6 +7,8 @@ How to:
 * Type a clue in the clue edit box
 * Click the add button.  The word will be displayed
 
+![image](https://user-images.githubusercontent.com/2046227/168495234-666ae44d-31cd-40bd-933d-f06fd88ac22a.png)
+
 # Add a second, down word.
 
 * Click on the top left corner
@@ -29,6 +31,10 @@ How to:
 
 * Click on the menu item File | Open
 * Browse to the file you saved and double click on it
+
+# Start Fresh
+
+* Click on the menu item File | Clear
 
 
 
