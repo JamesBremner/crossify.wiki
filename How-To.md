@@ -17,6 +17,8 @@ How to:
 * Type a clue in the clue edit box
 * Click the add button.  The word will be displayed
 
+![image](https://user-images.githubusercontent.com/2046227/168495303-5b246df0-48c1-4d10-9198-49faa4e3e064.png)
+
 # Display a blank grid, with clue numbers and clues.
 
 * Click on the clues button
